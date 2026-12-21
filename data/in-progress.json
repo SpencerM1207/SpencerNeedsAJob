@@ -36,15 +36,15 @@
       "title": "Tiling-desktop rice for my Mac",
       "status": "active",
       "kind": "Software",
+      "start": "October 2026",
       "summary": "Making macOS look and work like a Hyprland Linux setup with AeroSpace, SketchyBar and JankyBorders, plus VYNL, my own music widget.",
-      "next": "",
+      "next": "Polishing STAX, my desktop organizer",
       "links": [
         {
           "label": "VYNL on GitHub",
           "url": "https://github.com/SpencerM1207/VYNL"
         }
-      ],
-      "start": "October 2026"
+      ]
     },
     {
       "id": "capstone",
