@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Spencer Marchant</title>
+  <!-- Keeps the site out of search results; it only opens for people who have the link. Delete this line to let search engines list it. -->
+  <meta name="robots" content="noindex">
+  <meta name="description" content="Spencer Marchant: cybersecurity student at High Point University, graduating May 2027. Coursework, projects, and what I'm working on now.">
+  <meta name="theme-color" content="#141114">
+  <meta name="color-scheme" content="dark">
+  <meta property="og:title" content="Spencer Marchant">
+  <meta property="og:description" content="Cybersecurity student at High Point University, graduating May 2027.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/whoop.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/fonts/iosevka-400.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/familjen-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="assets/css/site.css">
+</head>
+<body>
+  <canvas id="wallpaper" aria-hidden="true" data-terrain="" data-label=""></canvas>
+  <p class="map-label" id="map-label" aria-hidden="true" hidden></p>
+  <p class="visually-hidden" id="fly-live" aria-live="polite"></p>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="bar">
+    <div class="bar-left">
+      <img class="bar-logo" src="assets/whoop.svg" alt="" width="22" height="22">
+      <nav class="workspaces" role="tablist" aria-label="Sections">
+        <button class="ws" role="tab" id="tab-about" aria-controls="panel-about" aria-selected="true" data-tab="about"><span class="ws-num">1</span><span class="ws-name">about</span></button>
+        <button class="ws" role="tab" id="tab-projects" aria-controls="panel-projects" aria-selected="false" tabindex="-1" data-tab="projects"><span class="ws-num">2</span><span class="ws-name">projects</span></button>
+        <button class="ws" role="tab" id="tab-in-progress" aria-controls="panel-in-progress" aria-selected="false" tabindex="-1" data-tab="in-progress"><span class="ws-num">3</span><span class="ws-name">in progress</span></button>
+      </nav>
+    </div>
+    <p class="bar-title" id="bar-title" aria-hidden="true">spencer@hpu: ~/about</p>
+    <div class="bar-right">
+      <time class="bar-mod bar-clock" id="bar-clock" title="My local time in High Point, NC"></time>
+      <span class="bar-mod bar-vtx" title="My video channel: Raceband 6, 5843 MHz">R6 5843</span>
+      <button class="bar-mod bar-arm" id="arm" type="button" aria-pressed="false" title="Arm the whoop and fly it around the page">SA disarmed</button>
+    </div>
+  </header>
+
+  <main id="main" tabindex="-1">
+    <section class="workspace" role="tabpanel" id="panel-about" aria-labelledby="tab-about"></section>
+    <section class="workspace" role="tabpanel" id="panel-projects" aria-labelledby="tab-projects" hidden></section>
+    <section class="workspace" role="tabpanel" id="panel-in-progress" aria-labelledby="tab-in-progress" hidden></section>
+  </main>
+
+  <footer class="colophon">
+    <p>No cookies or trackers. Everything here lives in three plain JSON files.</p>
+    <button class="text-button" type="button" id="print-all">Print all three pages</button>
+  </footer>
+
+  <noscript>
+    <p class="noscript">This site needs JavaScript to show its content. You can reach Spencer at <a href="mailto:smmjr07@gmail.com">smmjr07@gmail.com</a> or on <a href="https://www.linkedin.com/in/spencermar">LinkedIn</a>.</p>
+  </noscript>
+
+  <script type="module" src="assets/js/wallpaper.js"></script>
+  <script type="module" src="assets/js/app.js"></script>
+</body>
+</html>

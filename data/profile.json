@@ -1,0 +1,233 @@
+{
+  "name": "Spencer Marchant",
+  "handle": "spencer@hpu",
+  "tagline": "Cybersecurity senior at High Point University. I break things in labs, build things with ESP32s, and fly tiny drones.",
+  "updated": "2026-12-20",
+  "photo": "",
+  "resume": "",
+  "intro": [
+    "I study cybersecurity at High Point University and graduate in May 2027, with minors in computer science and data science.",
+    "I've worked the university IT service desk, interned at a managed service provider, and I'm a teaching assistant for two computer science courses. Most of my coursework is hands-on: Cisco routers, packed malware in an isolated VM, ESP32 hardware, and a full penetration test."
+  ],
+  "status": {
+    "open": true,
+    "text": "Looking for a full-time security, IT or network role starting after May 2027. Open to relocating anywhere in the US."
+  },
+  "facts": [
+    {
+      "label": "Degree",
+      "value": "B.S. in Cybersecurity"
+    },
+    {
+      "label": "Minors",
+      "value": "Computer Science, Data Science"
+    },
+    {
+      "label": "School",
+      "value": "High Point University"
+    },
+    {
+      "label": "Graduating",
+      "value": "May 2027"
+    },
+    {
+      "label": "Based in",
+      "value": "High Point, NC"
+    },
+    {
+      "label": "Clearance",
+      "value": "U.S. citizen, can be sponsored for a clearance"
+    }
+  ],
+  "links": [
+    {
+      "label": "Email",
+      "text": "smmjr07@gmail.com",
+      "url": "mailto:smmjr07@gmail.com"
+    },
+    {
+      "label": "LinkedIn",
+      "text": "linkedin.com/in/spencermar",
+      "url": "https://www.linkedin.com/in/spencermar"
+    },
+    {
+      "label": "GitHub",
+      "text": "github.com/SpencerM1207",
+      "url": "https://github.com/SpencerM1207"
+    }
+  ],
+  "education": {
+    "school": "High Point University",
+    "degree": "B.S. in Cybersecurity",
+    "minors": "Computer Science and Data Science",
+    "dates": "September 2023 to May 2027",
+    "gpa": "3.0",
+    "honors": [
+      "Presidential Scholar",
+      "Dean's List (Spring 2026, Fall 2026)"
+    ],
+    "coursework": [
+      {
+        "code": "CSC 3460",
+        "title": "Networking and Network Programming",
+        "note": "Wrote a multithreaded HTTP server on raw Python sockets, configured Cisco routers with OSPF, and worked Packet Tracer labs on subnetting, DHCP, DNS and routing algorithms."
+      },
+      {
+        "code": "CSC 3830",
+        "title": "Reverse Engineering and Malware Analysis",
+        "note": "Static and dynamic analysis of packed samples in an isolated VM, plus labs on process injection, VM evasion, keyloggers and ransomware."
+      },
+      {
+        "code": "CSC 3820",
+        "title": "Penetration Testing",
+        "note": "Final project was a full-chain compromise of five lab targets."
+      },
+      {
+        "code": "CSC 3710",
+        "title": "Internet of Things",
+        "note": "ESP32 labs on PWM, sensors and motor control, Wi-Fi and MQTT with Mosquitto and Node-RED, and a LoRa final project."
+      },
+      {
+        "code": "CSC 3940",
+        "title": "System Security",
+        "note": "I now TA this course."
+      },
+      {
+        "code": "CSC 3810",
+        "title": "Introduction to Information Security",
+        "note": ""
+      },
+      {
+        "code": "CSC 4210",
+        "title": "Operating Systems",
+        "note": ""
+      },
+      {
+        "code": "CSC 2410",
+        "title": "Computer Systems",
+        "note": ""
+      }
+    ],
+    "upcoming": [
+      {
+        "code": "CSC 4710",
+        "title": "Capstone",
+        "term": "Spring 2027"
+      }
+    ]
+  },
+  "experience": [
+    {
+      "role": "Undergraduate Teaching Assistant, CSC 3940 System Security",
+      "org": "High Point University",
+      "dates": "January 2026 to present",
+      "points": [
+        "First undergraduate TA for this 3000-level course, a role usually held by graduate students.",
+        "Tutor 60+ students one-on-one and in groups on password cracking, hash analysis, web vulnerability testing and secure system practices."
+      ]
+    },
+    {
+      "role": "Teaching Assistant, CSC 1720 Data Structures and Algorithms",
+      "org": "High Point University",
+      "dates": "Fall 2026 to Spring 2027",
+      "points": [
+        "Support students in the department's advanced first-year computer science course, a spot usually filled by the program's top students."
+      ]
+    },
+    {
+      "role": "MSP Intern, Service Desk",
+      "org": "Flagler Technologies, Boca Raton, FL",
+      "dates": "May 2025 to July 2025",
+      "points": [
+        "Troubleshot hardware, software and network issues for end users at 8 client organizations across different industries.",
+        "Handled Microsoft 365 administration for client environments.",
+        "Worked tickets and documentation in ConnectWise, IT Glue and Jira, and escalated with senior technicians."
+      ]
+    },
+    {
+      "role": "IT Service Desk Technician",
+      "org": "High Point University",
+      "dates": "January 2025 to January 2026",
+      "points": [
+        "Resolved 70 to 100 tickets a week in person as the first contact for student technology issues.",
+        "One of two students given ScreenConnect remote support access to troubleshoot user machines hands-on."
+      ]
+    },
+    {
+      "role": "Summer Camp Counselor",
+      "org": "Camp Timberlake",
+      "dates": "",
+      "points": [
+        "Taught activity safety to 150+ campers and ran the airsoft program, with a focus on teamwork."
+      ]
+    }
+  ],
+  "skills": [
+    {
+      "group": "Security",
+      "items": "Kali Linux, Nmap, Wireshark, John the Ripper, Aircrack-ng, Flipper Zero, Ghidra, IDA Pro, x32dbg and x64dbg, dnSpy, FLARE-VM"
+    },
+    {
+      "group": "Networking",
+      "items": "Cisco IOS CLI, Cisco Packet Tracer, OSPF, static and default routing, IPv4 subnetting, DHCP, DNS, TCP/IP, MQTT, LoRa, Cisco Meraki"
+    },
+    {
+      "group": "Systems and cloud",
+      "items": "Linux (Kali, Ubuntu), Windows, macOS, Microsoft 365 administration, Microsoft Azure, VirtualBox, Raspberry Pi"
+    },
+    {
+      "group": "IT service",
+      "items": "ServiceNow, Jira, ConnectWise, IT Glue, NinjaOne RMM, ScreenConnect, Stonly Guides"
+    },
+    {
+      "group": "Programming",
+      "items": "Python (sockets, threading), C and C++ (Arduino, ESP32, Windows API labs)"
+    }
+  ],
+  "activities": {
+    "dates": "September 2023 to present",
+    "items": [
+      "PantherSEC, the HPU cybersecurity club",
+      "Computer Science Society",
+      "Siegfried Leadership Fellows",
+      "Sigma Nu Fraternity"
+    ]
+  },
+  "interests": [
+    {
+      "title": "FPV",
+      "text": "I fly micro quads and name every one after a Pokémon. Above is the current fleet."
+    },
+    {
+      "title": "Ricing",
+      "text": "Making macOS look and work like a tiling Linux desktop. This site is styled after it."
+    },
+    {
+      "title": "Music",
+      "text": "EDM, mostly. I DJ'd for my fraternity and friends in my spare time."
+    }
+  ],
+  "fleet": [
+    {
+      "name": "Snom",
+      "model": "BetaFPV Meteor75 Pro",
+      "video": "analog",
+      "role": "freestyle",
+      "status": "flying"
+    },
+    {
+      "name": "mob7",
+      "model": "Happymodel Mobula7",
+      "video": "HDZero",
+      "role": "cinematic",
+      "status": "flying"
+    },
+    {
+      "name": "Ghastly",
+      "model": "BetaFPV Air75 II Champion",
+      "video": "analog",
+      "role": "freestyle",
+      "status": "fainted, lost in a lake, Nov 2026"
+    }
+  ]
+}

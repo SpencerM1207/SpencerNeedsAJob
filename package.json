@@ -1,0 +1,14 @@
+{
+  "name": "spencer-marchant-site",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Spencer Marchant's personal site: About, Projects and In progress, rendered from JSON.",
+  "scripts": {
+    "start": "node server.js",
+    "lan": "node server.js --lan",
+    "check": "node tools/check.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}

@@ -1,0 +1,251 @@
+{
+  "certifications": [
+    {
+      "name": "CompTIA Security+ (SY0-701)",
+      "issuer": "CompTIA",
+      "status": "in progress",
+      "date": "",
+      "url": ""
+    }
+  ],
+  "groups": [
+    {
+      "id": "security",
+      "title": "Security",
+      "note": "",
+      "tag": "sec"
+    },
+    {
+      "id": "networking",
+      "title": "Networking",
+      "note": "",
+      "tag": "net"
+    },
+    {
+      "id": "hardware",
+      "title": "Hardware and IoT",
+      "note": "",
+      "tag": "hw"
+    },
+    {
+      "id": "software",
+      "title": "Software and tools",
+      "note": "Personal tools I designed and shipped with Claude as a coding partner.",
+      "tag": "sw"
+    }
+  ],
+  "projects": [
+    {
+      "id": "pentest-final",
+      "group": "security",
+      "title": "Full-chain penetration test",
+      "context": "CSC 3820 final project",
+      "date": "January 2026 to April 2026",
+      "summary": "Compromised all five lab targets end to end, then wrote up the whole attack chain.",
+      "details": [
+        "Chained eight steps from an anonymous FTP exposure through credential recovery to cracking a wireless key.",
+        "Documented every step in a technical report."
+      ],
+      "tools": [
+        "Kali Linux",
+        "Nmap",
+        "Wireshark",
+        "John the Ripper",
+        "Aircrack-ng",
+        "Flipper Zero"
+      ],
+      "links": [],
+      "featured": true,
+      "checklist": [
+        "Linux server",
+        "Cloud-hosted server",
+        "Wireless network",
+        "RFID/NFC access controls",
+        "Raspberry Pi"
+      ]
+    },
+    {
+      "id": "cisco-two-lan",
+      "group": "networking",
+      "title": "Routed two-LAN network on Cisco hardware",
+      "context": "CSC 3460 Project 2, with a lab partner",
+      "date": "November 2026 to December 2026",
+      "summary": "Configured two Cisco 1941 routers over the console, from a wiped config to routed HTTP traffic between two switched LANs.",
+      "details": [
+        "Split a /26 block into four /28 subnets and enabled OSPF in area 0 so both LANs could reach each other.",
+        "Traced a cabling mismatch with show cdp neighbors, removed stale OSPF statements left by earlier groups, and fixed a missing client default gateway.",
+        "Wrote a multithreaded HTTP server on raw Python sockets that returns 200, 400, 404 and 405 responses, and verified it across the switched and routed networks in Wireshark."
+      ],
+      "tools": [
+        "Cisco IOS",
+        "OSPF",
+        "Python",
+        "Wireshark"
+      ],
+      "links": [],
+      "featured": true,
+      "figure": {
+        "src": "assets/figures/two-lan.svg",
+        "caption": "The routed network: two LANs and a router link, each a /28 carved from one /26.",
+        "motion": "packet"
+      }
+    },
+    {
+      "id": "friend-finder",
+      "group": "hardware",
+      "title": "LoRa friend finder",
+      "context": "CSC 3710 final project",
+      "date": "November 2026 to December 2026",
+      "summary": "Three handheld boxes that share GPS positions over 915 MHz LoRa and point to each friend on a 12-LED ring, in the style of a Totem Compass.",
+      "details": [
+        "Each box is a XIAO ESP32-S3 with a Wio-SX1262 LoRa radio, L76K GPS, LSM303AGR compass and a NeoPixel ring, powered by the same 1S LiPo packs I fly my drones on.",
+        "One Arduino sketch runs all three units: a 17-byte packet every 5 seconds, LED count by distance, a color per friend, and a tilt-compensated compass with on-device calibration.",
+        "Direction is least accurate at close range, where GPS error is larger than the distance between boxes."
+      ],
+      "tools": [
+        "ESP32-S3",
+        "LoRa",
+        "GPS",
+        "C++",
+        "Arduino"
+      ],
+      "links": [],
+      "featured": true,
+      "figure": {
+        "src": "assets/figures/friend-finder.svg",
+        "caption": "One box. All three units run the same hardware and the same sketch.",
+        "motion": "lora"
+      }
+    },
+    {
+      "id": "chrysalis",
+      "group": "security",
+      "title": "Project Chrysalis",
+      "context": "CSC 3830 team project",
+      "date": "December 2026",
+      "summary": "Reverse engineered log.dll, a DLL that hides what it really does behind decoy exports and imports resolved by hash.",
+      "details": [
+        "Traced a custom cipher built from a linear congruential generator and the AES inverse S-box, which automated tooling mislabels as plain AES.",
+        "My graded part was the decrypt, validate and return module, shown working in the team's integrated demo."
+      ],
+      "tools": [
+        "Ghidra",
+        "capa"
+      ],
+      "links": [],
+      "featured": false
+    },
+    {
+      "id": "malware-group",
+      "group": "security",
+      "title": "Malware analysis group investigation",
+      "context": "CSC 3830, Student Lead 2 of 3",
+      "date": "November 2026",
+      "summary": "Analyzed three assigned samples and one group-chosen sample, then combined everything into one report, an evidence archive and a 24-slide briefing.",
+      "details": [
+        "Led my assigned sample: a UPX-packed BraveSentry (Renos) scareware executable disguised as an Excel file. Unpacked it and ran static and dynamic analysis in an isolated VM.",
+        "Co-analyzed the group's chosen sample, an AgentTesla infostealer from MalwareBazaar."
+      ],
+      "tools": [
+        "x32dbg",
+        "UPX"
+      ],
+      "links": [],
+      "featured": false
+    },
+    {
+      "id": "packet-tracer",
+      "group": "networking",
+      "title": "Packet Tracer routing and services labs",
+      "context": "CSC 3460",
+      "date": "September 2026 to December 2026",
+      "summary": "Three-router topologies with serial WAN links, static and default routes, and OSPF with a tuned reference bandwidth.",
+      "details": [
+        "Deployed DHCP, a DNS A record and an HTTP server for client LANs.",
+        "Found a wrong default gateway and a mistyped static route with ping, traceroute and routing tables."
+      ],
+      "tools": [
+        "Cisco Packet Tracer",
+        "OSPF",
+        "DHCP",
+        "DNS"
+      ],
+      "links": [],
+      "featured": false
+    },
+    {
+      "id": "mqtt-dashboard",
+      "group": "hardware",
+      "title": "MQTT telemetry dashboard",
+      "context": "CSC 3710",
+      "date": "Fall 2026",
+      "summary": "An ESP32 publishes JSON sensor readings over Wi-Fi to a password-protected Mosquitto broker that feeds a Node-RED dashboard.",
+      "details": [],
+      "tools": [
+        "ESP32",
+        "MQTT",
+        "Mosquitto",
+        "Node-RED"
+      ],
+      "links": [],
+      "featured": false
+    },
+    {
+      "id": "vynl",
+      "group": "software",
+      "title": "VYNL",
+      "context": "Personal macOS app",
+      "date": "October 2026",
+      "summary": "A spinning vinyl record that floats on my desktop and expands into a music player, built for my Mac rice.",
+      "details": [
+        "Now Playing, synced lyrics from LRCLIB, and browsing for Spotify, SoundCloud and Apple Music.",
+        "A system-wide 10-band EQ built on a Core Audio process tap.",
+        "Shared with friends through GitHub with install instructions."
+      ],
+      "tools": [
+        "Swift",
+        "SwiftUI",
+        "AppKit",
+        "Core Audio"
+      ],
+      "links": [
+        {
+          "label": "Source on GitHub",
+          "url": "https://github.com/SpencerM1207/VYNL"
+        }
+      ],
+      "featured": false
+    },
+    {
+      "id": "flight-window",
+      "group": "software",
+      "title": "HPU Flight Window",
+      "context": "Personal tool",
+      "date": "September 2026",
+      "summary": "A go or no-go page for flying my drones on campus that combines the NWS forecast, FAA airspace and North Carolina drone law.",
+      "details": [
+        "Wind limits tuned to my aircraft, a no-fly map around local hazards, and a daily automatic forecast refresh."
+      ],
+      "tools": [
+        "NWS API",
+        "SVG"
+      ],
+      "links": [],
+      "featured": false
+    },
+    {
+      "id": "healing-bay",
+      "group": "software",
+      "title": "Healing Bay",
+      "context": "Personal tool",
+      "date": "October 2026",
+      "summary": "A retro page that tracks my quads, their Betaflight rates and video channels, warns about channel clashes, and prices replacement parts.",
+      "details": [],
+      "tools": [
+        "DIYFPV price data"
+      ],
+      "links": [],
+      "featured": false
+    }
+  ]
+}

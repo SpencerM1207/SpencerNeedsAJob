@@ -1,0 +1,70 @@
+{
+  "updated": "2026-12-20",
+  "items": [
+    {
+      "id": "security-plus",
+      "title": "CompTIA Security+ (SY0-701)",
+      "status": "active",
+      "kind": "Certification",
+      "summary": "Studying for CompTIA's core security certification.",
+      "next": "",
+      "links": [],
+      "start": ""
+    },
+    {
+      "id": "hdzero-whoop",
+      "title": "Custom HDZero micro quad",
+      "status": "active",
+      "kind": "Hardware",
+      "summary": "Planning a 1S HDZero whoop around an AIO5 board and Eco camera that reuses the BT2.0 batteries I already own, with as little soldering as possible.",
+      "next": "Choose between a 65 mm and 75 mm frame.",
+      "links": [],
+      "start": "December 2026"
+    },
+    {
+      "id": "goggle-mount",
+      "title": "3D-printed goggle mount for a helmet",
+      "status": "active",
+      "kind": "Hardware",
+      "summary": "A parametric flip-up mount that clips my HDZero Goggle 2 onto a bump helmet's NVG mount, with a click-detent hinge and clearance for the patch antennas. Designed, not printed yet.",
+      "next": "Print the fit-test part and check the clip.",
+      "links": [],
+      "start": "December 2026"
+    },
+    {
+      "id": "mac-rice",
+      "title": "Tiling-desktop rice for my Mac",
+      "status": "active",
+      "kind": "Software",
+      "summary": "Making macOS look and work like a Hyprland Linux setup with AeroSpace, SketchyBar and JankyBorders, plus VYNL, my own music widget.",
+      "next": "",
+      "links": [
+        {
+          "label": "VYNL on GitHub",
+          "url": "https://github.com/SpencerM1207/VYNL"
+        }
+      ],
+      "start": "October 2026"
+    },
+    {
+      "id": "capstone",
+      "title": "Senior capstone, CSC 4710",
+      "status": "next",
+      "kind": "School",
+      "summary": "My final-semester capstone project at High Point University.",
+      "next": "",
+      "links": [],
+      "start": "Spring 2027"
+    },
+    {
+      "id": "desk-pet",
+      "title": "Desk pet from a tiny whoop",
+      "status": "idea",
+      "kind": "Hardware",
+      "summary": "Turning a tiny whoop into a tamagotchi-style desk pet that can see through its camera. Still deciding if it's worth the parts.",
+      "next": "",
+      "links": [],
+      "start": "December 2026"
+    }
+  ]
+}
